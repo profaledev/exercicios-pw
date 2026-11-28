@@ -120,7 +120,7 @@ Esse é exatamente o tipo de base necessária para a programação profissional.
 
 ## 🌐 Video
 
-Para visualizar o projeto funcionando diretamente no navegador, acesse:
+Para visualizar o video da atividade, acesse:
 
 ### 👉 [Abrir o To-do List](https://www.youtube.com/watch?v=IqfFeASanxU&authuser=0)
 
